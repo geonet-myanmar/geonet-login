@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GeoNet – Log In</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Helvetica, Arial, sans-serif;
+      background-color: #f0f2f5;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 32px;
+      width: 100%;
+      max-width: 980px;
+      padding: 0 20px;
+    }
+
+    /* ── Brand / hero ── */
+    .brand {
+      flex: 1;
+      max-width: 430px;
+    }
+
+    .brand-logo {
+      font-size: 60px;
+      font-weight: 800;
+      color: #1877f2;
+      letter-spacing: -2px;
+      line-height: 1;
+      margin-bottom: 16px;
+      user-select: none;
+    }
+
+    .brand-tagline {
+      font-size: 28px;
+      font-weight: 400;
+      color: #1c1e21;
+      line-height: 1.35;
+    }
+
+    /* ── Card ── */
+    .card {
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,.1), 0 8px 16px rgba(0,0,0,.1);
+      padding: 20px 16px 28px;
+      width: 100%;
+      max-width: 396px;
+    }
+
+    .card input[type="text"],
+    .card input[type="email"],
+    .card input[type="password"] {
+      width: 100%;
+      height: 52px;
+      border: 1px solid #dddfe2;
+      border-radius: 6px;
+      font-size: 17px;
+      padding: 0 16px;
+      margin-bottom: 14px;
+      color: #1c1e21;
+      outline: none;
+      transition: border-color .15s;
+    }
+
+    .card input:focus {
+      border-color: #1877f2;
+      box-shadow: 0 0 0 2px rgba(24,119,242,.2);
+    }
+
+    .card input::placeholder {
+      color: #8a8d91;
+    }
+
+    .btn-login {
+      width: 100%;
+      height: 52px;
+      border: none;
+      border-radius: 6px;
+      background-color: #1877f2;
+      color: #fff;
+      font-size: 20px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color .15s;
+    }
+
+    .btn-login:hover { background-color: #166fe5; }
+    .btn-login:active { background-color: #1464d8; }
+
+    .forgot {
+      display: block;
+      text-align: center;
+      font-size: 14px;
+      color: #1877f2;
+      text-decoration: none;
+      margin: 16px 0 20px;
+    }
+
+    .forgot:hover { text-decoration: underline; }
+
+    .divider {
+      border: none;
+      border-top: 1px solid #dadde1;
+      margin-bottom: 20px;
+    }
+
+    .btn-create {
+      display: block;
+      width: fit-content;
+      margin: 0 auto;
+      height: 48px;
+      padding: 0 24px;
+      border: none;
+      border-radius: 6px;
+      background-color: #42b72a;
+      color: #fff;
+      font-size: 17px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color .15s;
+    }
+
+    .btn-create:hover { background-color: #36a420; }
+    .btn-create:active { background-color: #2b9117; }
+
+    /* ── Footer ── */
+    footer {
+      margin-top: 28px;
+      font-size: 12px;
+      color: #737373;
+      text-align: center;
+      line-height: 2;
+    }
+
+    footer a { color: #737373; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+
+    /* ── Responsive ── */
+    @media (max-width: 768px) {
+      .container { flex-direction: column; gap: 20px; padding: 20px 16px; }
+      .brand { text-align: center; max-width: 100%; }
+      .brand-logo { font-size: 44px; }
+      .brand-tagline { font-size: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- Brand / hero -->
+    <div class="brand">
+      <div class="brand-logo">GeoNet</div>
+      <p class="brand-tagline">Connect with friends and the world around you on GeoNet.</p>
+    </div>
+
+    <!-- Login card -->
+    <div class="card">
+      <form action="#" method="post" autocomplete="on">
+        <input
+          id="_R_1h6kqsqppb6amH1_"
+          type="text"
+          name="email"
+          placeholder="Email address or phone number"
+          autocomplete="username"
+          required
+        />
+        <input
+          id="_R_1hmkqsqppb6amH1_"
+          type="password"
+          name="password"
+          placeholder="Password"
+          autocomplete="current-password"
+          required
+        />
+        <button type="submit" class="btn-login">Log in</button>
+      </form>
+
+      <a class="forgot" href="#">Forgotten password?</a>
+      <hr class="divider" />
+      <button type="button" class="btn-create">Create new account</button>
+    </div>
+  </div>
+
+  <footer>
+    <div>
+      <a href="#">English (US)</a> &middot;
+      <a href="#">မြန်မာဘာသာ</a> &middot;
+      <a href="#">中文(简体)</a> &middot;
+      <a href="#">Español</a> &middot;
+      <a href="#">日本語</a>
+    </div>
+    <div style="margin-top:8px;">
+      <a href="#">Sign Up</a> &middot;
+      <a href="#">Log In</a> &middot;
+      <a href="#">Messenger</a> &middot;
+      <a href="#">Privacy</a> &middot;
+      <a href="#">Terms</a> &middot;
+      <a href="#">Help</a>
+    </div>
+    <div style="margin-top:8px;">&copy; 2026 GeoNet</div>
+  </footer>
+
+</body>
+</html>
